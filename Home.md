@@ -1,12 +1,10 @@
 ✨ Welkom bij de Connect Your Tribe FDND Visitekaartje wiki!
 
 🧭 Navigeer door deze wiki heen.
-- [💌 Debriefing]()
 - [👀 Analyse]()
 - [🎨 Ontwerp]()
 - [🔨 Bouwen]()
 - [✨ Testen]()
-
 - [👶 Feedback]()
 
 🧭 Navigeer door deze repository heen.
