@@ -10,4 +10,4 @@
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/M4TThys123/connect-your-tribe-fdnd-visitekaartje)
 - [🛑 Issues](https://github.com/M4TThys123/connect-your-tribe-fdnd-visitekaartje/issues)
-- [🌐 Live Versie](https://m4tthys123.github.io/keep-users-in-control-coding-the-curbs/)
+- [🌐 Live Versie](https://m4tthys123.github.io/SPRINT-7-Visitekaartje-V2/)
